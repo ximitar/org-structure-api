@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual env / local python
+.venv/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+
+# VS Code (ВЫБЕРИ: либо игнорить полностью, либо только мусор)
+.vscode/*
+!.vscode/settings.json
+
+# Local secrets
+.env
+.env.*

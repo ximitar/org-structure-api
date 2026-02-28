@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "C:\\Users\\ximit\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "python.analysis.extraPaths": ["C:\\Users\\ximit\\org-structure-api\\org_api"],
+  "python.analysis.autoSearchPaths": true
+}
